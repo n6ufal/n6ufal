@@ -20,9 +20,9 @@ A few things I've enjoyed building:
 
 ## 🎵 Recently played
 <!--START_LASTFM_RECENT:{"rows": 3}-->
-> ∙ **[Kool Thing](https://www.last.fm/music/Sonic+Youth/_/Kool+Thing)** - Sonic Youth<br/>
-> ∙ **[PDA - 2012 Remaster](https://www.last.fm/music/Interpol/_/PDA+-+2012+Remaster)** - Interpol<br/>
-> ∙ **[Passionfruit](https://www.last.fm/music/Drake/_/Passionfruit)** - Drake<br/>
+> ∙ **[Never Leave](https://www.last.fm/music/DVBBS/_/Never+Leave)** - DVBBS<br/>
+> ∙ **[Daddy Issues](https://www.last.fm/music/The+Neighbourhood/_/Daddy+Issues)** - The Neighbourhood<br/>
+> ∙ **[Devil in a New Dress (feat. Rick Ross)](https://www.last.fm/music/Kanye+West/_/Devil+in+a+New+Dress+(feat.+Rick+Ross))** - Kanye West<br/>
 <!--END_LASTFM_RECENT-->
 
 ## Around the web
