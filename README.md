@@ -20,9 +20,9 @@ A few things I've enjoyed building:
 
 ## 🎵 Recently played
 <!--START_LASTFM_RECENT:{"rows": 3}-->
-> ∙ **[Don't Blink Or Stare](https://www.last.fm/music/BloodHound+Q50,+Bloodhound+Lil+Jeff+&+CEO+Trayle/_/Don%27t+Blink+Or+Stare)** - BloodHound Q50, Bloodhound Lil Jeff & CEO Trayle<br/>
-> ∙ **[Congrats](https://www.last.fm/music/OsamaSon/_/Congrats)** - OsamaSon<br/>
-> ∙ **[Never Leave](https://www.last.fm/music/DVBBS/_/Never+Leave)** - DVBBS<br/>
+> ∙ **[Bullet With Butterfly Wings](https://www.last.fm/music/+noredirect/Smashing+Pumpkins/_/Bullet+With+Butterfly+Wings)** - Smashing Pumpkins<br/>
+> ∙ **[Don't Leave Me](https://www.last.fm/music/blink-182/_/Don%27t+Leave+Me)** - blink-182<br/>
+> ∙ **[Jaded](https://www.last.fm/music/Green+Day/_/Jaded)** - Green Day<br/>
 <!--END_LASTFM_RECENT-->
 
 ## Around the web
