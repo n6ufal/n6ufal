@@ -20,9 +20,9 @@ A few things I've enjoyed building:
 
 ## 🎵 Recently played
 <!--START_LASTFM_RECENT:{"rows": 3}-->
+> ∙ **[Don't Blink Or Stare](https://www.last.fm/music/BloodHound+Q50,+Bloodhound+Lil+Jeff+&+CEO+Trayle/_/Don%27t+Blink+Or+Stare)** - BloodHound Q50, Bloodhound Lil Jeff & CEO Trayle<br/>
+> ∙ **[Congrats](https://www.last.fm/music/OsamaSon/_/Congrats)** - OsamaSon<br/>
 > ∙ **[Never Leave](https://www.last.fm/music/DVBBS/_/Never+Leave)** - DVBBS<br/>
-> ∙ **[Daddy Issues](https://www.last.fm/music/The+Neighbourhood/_/Daddy+Issues)** - The Neighbourhood<br/>
-> ∙ **[Devil in a New Dress (feat. Rick Ross)](https://www.last.fm/music/Kanye+West/_/Devil+in+a+New+Dress+(feat.+Rick+Ross))** - Kanye West<br/>
 <!--END_LASTFM_RECENT-->
 
 ## Around the web
