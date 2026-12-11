@@ -19,15 +19,15 @@ A few things I've enjoyed building:
 <!-- blog-end -->
 
 ## 🎵 Recently played
-<!--START_LASTFM_RECENT:{"rows": 3}-->
-> ∙ **[Congrats](https://www.last.fm/music/OsamaSon/_/Congrats)** - OsamaSon<br/>
-> ∙ **[Rapp Snitch Knishes (feat. Mr. Fantastik)](https://www.last.fm/music/MF+DOOM/_/Rapp+Snitch+Knishes+(feat.+Mr.+Fantastik))** - MF DOOM<br/>
-> ∙ **[Bullet With Butterfly Wings](https://www.last.fm/music/+noredirect/Smashing+Pumpkins/_/Bullet+With+Butterfly+Wings)** - Smashing Pumpkins<br/>
-<!--END_LASTFM_RECENT-->
+<!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
+> ∙ **[15 Step](https://open.spotify.com/track/4oXg7xT4ksBxHTx8PcmSXw)** - Radiohead<br/>
+> ∙ **[I've Been So Lost for So Long](https://open.spotify.com/track/60O5Zc6GiPKuCksAB4IRbN)** - American Football<br/>
+> ∙ **[Hit the Roof](https://open.spotify.com/track/3YELnkHqpHtujuv35OeGlg)** - I Hate It Too<br/>
+<!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
 
 - 🌐 [alifnaufal.me](https://alifnaufal.me)
 - 📫 [alifnaufal@duck.com](mailto:alifnaufal@duck.com)
-- 🎵 [Last.fm](https://www.last.fm/user/alifnaufal)
+- 🎵 [ListenBrainz](https://listenbrainz.org/user/fokker/)
 - 🎧 [Spotify](https://open.spotify.com/user/fjvvc8gihy2bj471qal9zrg6v)
