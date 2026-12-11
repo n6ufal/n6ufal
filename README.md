@@ -20,9 +20,9 @@ A few things I've enjoyed building:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[15 Step](https://open.spotify.com/track/4oXg7xT4ksBxHTx8PcmSXw)** - Radiohead<br/>
-> ∙ **[I've Been So Lost for So Long](https://open.spotify.com/track/60O5Zc6GiPKuCksAB4IRbN)** - American Football<br/>
-> ∙ **[Hit the Roof](https://open.spotify.com/track/3YELnkHqpHtujuv35OeGlg)** - I Hate It Too<br/>
+> ∙ **[Crickets Throw Their Voice](https://music.youtube.com/watch?v=uGOEv5078Gs)** - Basement<br/>
+> ∙ **[Juicy (2005 Remaster)](https://music.youtube.com/watch?v=etlx02dJM3g)** - Notorious B.I.G.<br/>
+> ∙ **[Twinz (Deep Cover 98) (feat. Fat Joe)](https://music.youtube.com/watch?v=3AQBW-li_hE)** - Big Punisher<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
