@@ -20,9 +20,9 @@ A few things I've enjoyed building:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[Crickets Throw Their Voice](https://music.youtube.com/watch?v=uGOEv5078Gs)** - Basement<br/>
-> ∙ **[Juicy (2005 Remaster)](https://music.youtube.com/watch?v=etlx02dJM3g)** - Notorious B.I.G.<br/>
-> ∙ **[Twinz (Deep Cover 98) (feat. Fat Joe)](https://music.youtube.com/watch?v=3AQBW-li_hE)** - Big Punisher<br/>
+> ∙ **[Promised Land](https://musicbrainz.org/recording/10885400-5913-4b33-a9db-297d4f6d424b)** - Ben Buitendijk<br/>
+> ∙ **[Winona](https://musicbrainz.org/recording/caacae70-c674-4fdb-bfb4-013d3d71745f)** - DJ Boring<br/>
+> ∙ **[Voyager](https://music.apple.com/us/song/697195991)** - Daft Punk<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
