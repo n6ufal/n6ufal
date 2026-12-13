@@ -20,9 +20,9 @@ A few things I've enjoyed building:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[Promised Land](https://musicbrainz.org/recording/10885400-5913-4b33-a9db-297d4f6d424b)** - Ben Buitendijk<br/>
-> ∙ **[Winona](https://musicbrainz.org/recording/caacae70-c674-4fdb-bfb4-013d3d71745f)** - DJ Boring<br/>
-> ∙ **[Voyager](https://music.apple.com/us/song/697195991)** - Daft Punk<br/>
+> ∙ **(free) xaviersobased type beat “i know you”** - bloomcrzy<br/>
+> ∙ **not allowed flip** - bloomcr4zy<br/>
+> ∙ **I Know You hoodtrap/jerk remix** - Faye Webster<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
