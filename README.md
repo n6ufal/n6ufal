@@ -20,9 +20,9 @@ A few things I've enjoyed building:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **(free) xaviersobased type beat “i know you”** - bloomcrzy<br/>
-> ∙ **not allowed flip** - bloomcr4zy<br/>
-> ∙ **I Know You hoodtrap/jerk remix** - Faye Webster<br/>
+> ∙ **[The Way Life Goes (feat. Oh Wonder)](https://musicbrainz.org/recording/17bbadda-6ba1-4c48-b9c2-f760bbe2a86c)** - Lil Uzi Vert<br/>
+> ∙ **[Janice STFU](https://music.apple.com/us/song/6769568596)** - Drake<br/>
+> ∙ **[Bank Account](https://musicbrainz.org/recording/1d8be937-3bf8-49f3-a1ec-cf8210e77435)** - 21 Savage<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
