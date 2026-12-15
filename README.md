@@ -20,9 +20,9 @@ A few things I've enjoyed building:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[The Way Life Goes (feat. Oh Wonder)](https://musicbrainz.org/recording/17bbadda-6ba1-4c48-b9c2-f760bbe2a86c)** - Lil Uzi Vert<br/>
-> ∙ **[Janice STFU](https://music.apple.com/us/song/6769568596)** - Drake<br/>
-> ∙ **[Bank Account](https://musicbrainz.org/recording/1d8be937-3bf8-49f3-a1ec-cf8210e77435)** - 21 Savage<br/>
+> ∙ **[Red String](https://open.spotify.com/track/6YkeaJLKrR6RtSY2pJB2fs)** - Sweet Pill<br/>
+> ∙ **[The Things We Lose](https://open.spotify.com/track/10tTbeQkUohOdF5iw91ewN)** - I'm Glad It's You<br/>
+> ∙ **[Red & Blue Jeans](https://open.spotify.com/track/0j3m9AfsZfanscT1uLrVk1)** - The Promise Ring<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
