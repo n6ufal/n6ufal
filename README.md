@@ -20,9 +20,9 @@ A few things I've enjoyed building:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[Nikes on My Feet](https://open.spotify.com/track/0m0GzwCkfuFcxOlLjgpudo)** - Mac Miller<br/>
-> ∙ **[It Was A Good Day](https://open.spotify.com/track/2qOm7ukLyHUXWyR4ZWLwxA)** - Ice Cube<br/>
-> ∙ **[Edward 40hands](https://open.spotify.com/track/6MExehlWTF49eRhXAXRpB1)** - Mom Jeans.<br/>
+> ∙ **[Daylily - Live at Studio 4](https://open.spotify.com/track/2LoZO9I42BRGcvKmkoxpJA)** - Movements<br/>
+> ∙ **[Everything Is Embarrassing](https://open.spotify.com/track/7j3nbSiaWphYU2cFgyQXd9)** - Sky Ferreira<br/>
+> ∙ **[kisses](https://open.spotify.com/track/7LuPjGUfJqxuW14W4gMrU2)** - Slowdive<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
