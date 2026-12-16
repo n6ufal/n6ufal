@@ -20,9 +20,9 @@ A few things I've enjoyed building:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[Red String](https://open.spotify.com/track/6YkeaJLKrR6RtSY2pJB2fs)** - Sweet Pill<br/>
-> ∙ **[The Things We Lose](https://open.spotify.com/track/10tTbeQkUohOdF5iw91ewN)** - I'm Glad It's You<br/>
-> ∙ **[Red & Blue Jeans](https://open.spotify.com/track/0j3m9AfsZfanscT1uLrVk1)** - The Promise Ring<br/>
+> ∙ **[Nikes on My Feet](https://open.spotify.com/track/0m0GzwCkfuFcxOlLjgpudo)** - Mac Miller<br/>
+> ∙ **[It Was A Good Day](https://open.spotify.com/track/2qOm7ukLyHUXWyR4ZWLwxA)** - Ice Cube<br/>
+> ∙ **[Edward 40hands](https://open.spotify.com/track/6MExehlWTF49eRhXAXRpB1)** - Mom Jeans.<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
