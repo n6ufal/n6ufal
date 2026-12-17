@@ -20,9 +20,9 @@ A few things I've enjoyed building:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[Daylily - Live at Studio 4](https://open.spotify.com/track/2LoZO9I42BRGcvKmkoxpJA)** - Movements<br/>
-> ∙ **[Everything Is Embarrassing](https://open.spotify.com/track/7j3nbSiaWphYU2cFgyQXd9)** - Sky Ferreira<br/>
-> ∙ **[kisses](https://open.spotify.com/track/7LuPjGUfJqxuW14W4gMrU2)** - Slowdive<br/>
+> ∙ **[Banquet](https://open.spotify.com/track/4juzduULFJiZVIcrC1tkxE)** - Bloc Party<br/>
+> ∙ **[Our Swords](https://open.spotify.com/track/766EIreId79ZFBkiDO1Ial)** - Band of Horses<br/>
+> ∙ **[Lazy Eye - Jason Bentley Remix](https://open.spotify.com/track/1njWZTiH6k7WkReOx43ieW)** - Silversun Pickups, Jason Bentley<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
