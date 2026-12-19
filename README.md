@@ -1,14 +1,14 @@
 # <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"> Hey, I'm Alif
 
-I'm a coffee-fueled English Literature grad that likes building weird little things that solve very specific problems. Most of the stuff here started as "there has to be a better way to do this."
+I'm an English Literature graduate who likes building small tools for specific problems. Most of my projects start with a simple question: is there a better way to do this?
 
-A few things I've enjoyed building:
+A few things I've built:
 
 | Project | Description |
 | --- | --- |
-| 😈 **[Letter Demon](https://github.com/n6ufal/Letter-Demon)** | Windows word game assistant that searches 477k+ words in milliseconds, finds the hardest follow-ups, and types them like a human. |
-| 🧠 **[alifnaufal.me](https://alifnaufal.me)** | Personal blog and knowledge dump built with Hugo and hosted on GitHub Pages. |
-| 💻 **[dotfiles](https://github.com/n6ufal/.dotfiles)** | Personal configurations for Windows, PowerShell, Starship, and developer tooling. |
+| 😈 **[Letter Demon](https://github.com/n6ufal/Letter-Demon)** | Windows word game helper that searches 477k+ words quickly, suggests strong follow-ups, and types at a natural pace. |
+| 🧠 **[alifnaufal.me](https://alifnaufal.me)** | Personal blog and notes, built with Hugo and hosted on GitHub Pages. |
+| 💻 **[dotfiles](https://github.com/n6ufal/.dotfiles)** | My personal setup for Windows, PowerShell, Starship, and other developer tools. |
 
 ## ✍️ Latest from blog
 <!-- blog-start -->
