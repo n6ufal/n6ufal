@@ -19,9 +19,9 @@ A few things I've built:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[Swimming Pools (Drank) (Extended Version)](https://open.spotify.com/track/3VYzbU22BooAROigHHwycs)** - Kendrick Lamar<br/>
-> ∙ **[Lazy Eye - Jason Bentley Remix](https://open.spotify.com/track/1njWZTiH6k7WkReOx43ieW)** - Silversun Pickups, Jason Bentley<br/>
-> ∙ **[Julius](https://open.spotify.com/track/1i8KAVSv0zo4IRipBUm9jZ)** - STRFKR<br/>
+> ∙ **[Show You](https://open.spotify.com/track/4N0Rh3Ml9RrCIhaKwGuVJg)** - CLOVA<br/>
+> ∙ **[Questions](https://open.spotify.com/track/3JzdfdsLkJlyTWZwhoCr6x)** - Monty<br/>
+> ∙ **[Diamonds](https://open.spotify.com/track/4IgHjm0DQwnxoOryCeU6aK)** - QZB, Sydney Bryce<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
