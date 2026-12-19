@@ -20,9 +20,9 @@ A few things I've enjoyed building:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[Banquet](https://open.spotify.com/track/4juzduULFJiZVIcrC1tkxE)** - Bloc Party<br/>
-> ∙ **[Our Swords](https://open.spotify.com/track/766EIreId79ZFBkiDO1Ial)** - Band of Horses<br/>
+> ∙ **[Swimming Pools (Drank) (Extended Version)](https://open.spotify.com/track/3VYzbU22BooAROigHHwycs)** - Kendrick Lamar<br/>
 > ∙ **[Lazy Eye - Jason Bentley Remix](https://open.spotify.com/track/1njWZTiH6k7WkReOx43ieW)** - Silversun Pickups, Jason Bentley<br/>
+> ∙ **[Julius](https://open.spotify.com/track/1i8KAVSv0zo4IRipBUm9jZ)** - STRFKR<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
