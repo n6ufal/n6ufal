@@ -1,6 +1,10 @@
+import http.client
 import json
+import os
 import re
 import sys
+import time
+from email.utils import parsedate_to_datetime
 from typing import Any, Dict, List, Optional
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote
@@ -12,15 +16,95 @@ API_URL = f"https://api.listenbrainz.org/1/user/{USER}/listens?count=3"
 START_MARKER = '<!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->'
 END_MARKER = "<!--END_LISTENBRAINZ_RECENT-->"
 README_PATH = "README.md"
+MAX_ATTEMPTS = 4
+RETRYABLE_STATUS = {429, 500, 502, 503, 504}
+BASE_RETRY_DELAY = 2.0
+MAX_RETRY_DELAY = 60.0
+
+
+def request_headers() -> Dict[str, str]:
+    headers = {"User-Agent": "n6ufal-profile-readme/1.0"}
+    token = os.environ.get("LISTENBRAINZ_TOKEN", "").strip()
+    if token:
+        headers["Authorization"] = f"Token {token}"
+    return headers
+
+
+def server_retry_delay(error: HTTPError) -> float:
+    if error.headers is None:
+        return 0.0
+    for name in ("Retry-After", "X-RateLimit-Reset-In"):
+        value = error.headers.get(name)
+        if not value:
+            continue
+        try:
+            return max(0.0, float(value))
+        except ValueError:
+            try:
+                retry_at = parsedate_to_datetime(value)
+            except (TypeError, ValueError):
+                continue
+            return max(0.0, retry_at.timestamp() - time.time())
+    return 0.0
+
+
+def retry_delay(attempt: int, error: Exception) -> float:
+    delay = BASE_RETRY_DELAY * (2 ** (attempt - 1))
+    if isinstance(error, HTTPError):
+        delay = max(delay, server_retry_delay(error))
+    return min(delay, MAX_RETRY_DELAY)
+
+
+def describe_http_error(error: HTTPError) -> str:
+    message = f"HTTP {error.code} {error.reason}"
+    try:
+        body = error.read().decode("utf-8", errors="replace")
+    except OSError:
+        return message
+    detail = " ".join(body.split())[:200]
+    return f"{message}: {detail}" if detail else message
 
 
 def fetch_listens() -> List[Dict[str, Any]]:
-    request = Request(API_URL, headers={"User-Agent": "n6ufal-profile-readme/1.0"})
-    try:
-        with urlopen(request, timeout=20) as response:
-            payload = json.load(response).get("payload", {})
-    except (HTTPError, URLError, TimeoutError, json.JSONDecodeError) as error:
-        raise RuntimeError(f"Could not fetch ListenBrainz listens: {error}") from error
+    last_error: Optional[Exception] = None
+    for attempt in range(1, MAX_ATTEMPTS + 1):
+        request = Request(API_URL, headers=request_headers())
+        try:
+            with urlopen(request, timeout=20) as response:
+                payload = json.load(response).get("payload", {})
+            break
+        except HTTPError as error:
+            if error.code == 401:
+                raise RuntimeError(
+                    "ListenBrainz rejected LISTENBRAINZ_TOKEN (HTTP 401). "
+                    "Check the repository secret."
+                ) from error
+            if error.code not in RETRYABLE_STATUS or attempt == MAX_ATTEMPTS:
+                raise RuntimeError(
+                    f"Could not fetch ListenBrainz listens: {describe_http_error(error)}"
+                ) from error
+            last_error = error
+        except (
+            URLError,
+            TimeoutError,
+            json.JSONDecodeError,
+            http.client.HTTPException,
+            OSError,
+        ) as error:
+            if attempt == MAX_ATTEMPTS:
+                raise RuntimeError(f"Could not fetch ListenBrainz listens: {error}") from error
+            last_error = error
+
+        assert last_error is not None
+        delay = retry_delay(attempt, last_error)
+        print(
+            f"ListenBrainz request failed (attempt {attempt}/{MAX_ATTEMPTS}): "
+            f"{last_error}; retrying in {delay:.1f}s",
+            file=sys.stderr,
+        )
+        time.sleep(delay)
+    else:
+        raise RuntimeError(f"Could not fetch ListenBrainz listens: {last_error}")
 
     listens = payload.get("listens")
     if not isinstance(listens, list) or not listens:
