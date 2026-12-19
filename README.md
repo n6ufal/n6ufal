@@ -9,7 +9,6 @@ A few things I've enjoyed building:
 | 😈 **[Letter Demon](https://github.com/n6ufal/Letter-Demon)** | Windows word game assistant that searches 477k+ words in milliseconds, finds the hardest follow-ups, and types them like a human. |
 | 🧠 **[alifnaufal.me](https://alifnaufal.me)** | Personal blog and knowledge dump built with Hugo and hosted on GitHub Pages. |
 | 💻 **[dotfiles](https://github.com/n6ufal/.dotfiles)** | Personal configurations for Windows, PowerShell, Starship, and developer tooling. |
-| 🤖 **[claude-usage-widget](https://github.com/n6ufal/claude-usage-widget)** | Lightweight floating widget for monitoring Claude API usage in real time. |
 
 ## ✍️ Latest from blog
 <!-- blog-start -->
@@ -29,5 +28,5 @@ A few things I've enjoyed building:
 
 - 🌐 [alifnaufal.me](https://alifnaufal.me)
 - 📫 [alifnaufal@duck.com](mailto:alifnaufal@duck.com)
-- 🎵 [ListenBrainz](https://listenbrainz.org/user/fokker/)
+- 🎵 [ListenBrainz](https://listenbrainz.org/user/fokker/) · [Last.fm](https://www.last.fm/user/alifnaufal)
 - 🎧 [Spotify](https://open.spotify.com/user/fjvvc8gihy2bj471qal9zrg6v)
