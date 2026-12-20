@@ -19,9 +19,9 @@ A few things I've built:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[Show You](https://open.spotify.com/track/4N0Rh3Ml9RrCIhaKwGuVJg)** - CLOVA<br/>
-> ∙ **[Questions](https://open.spotify.com/track/3JzdfdsLkJlyTWZwhoCr6x)** - Monty<br/>
-> ∙ **[Diamonds](https://open.spotify.com/track/4IgHjm0DQwnxoOryCeU6aK)** - QZB, Sydney Bryce<br/>
+> ∙ **[Duvet](https://music.apple.com/gb/song/1596227762)** - bôa<br/>
+> ∙ **[Vanished](https://open.spotify.com/track/4AiutRZu2nZnSRatQcczqE)** - Crystal Castles<br/>
+> ∙ **[Myth](https://soundcloud.com/subpop/beach-house-myth-1)** - Beach House<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
