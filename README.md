@@ -19,9 +19,9 @@ A few things I've built:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[kisses](https://open.spotify.com/track/7LuPjGUfJqxuW14W4gMrU2)** - Slowdive<br/>
-> ∙ **[Starting Over](https://musicbrainz.org/recording/2bf72659-9c12-49cd-a7f5-8ea27c2dfdb7)** - LSD and the Search for God<br/>
-> ∙ **[I Follow Rivers - The Magician Remix](https://musicbrainz.org/recording/8ec7848b-e266-4abc-99bf-b651206762ad)** - Lykke Li<br/>
+> ∙ **[Easter Pink](https://musicbrainz.org/recording/aaf9f56b-9c4d-47c9-8b18-168d49a90b80)** - fakemink<br/>
+> ∙ **[Easter Pink](https://musicbrainz.org/recording/aaf9f56b-9c4d-47c9-8b18-168d49a90b80)** - fakemink<br/>
+> ∙ **[Rottweiler](https://musicbrainz.org/recording/d82c13e7-7d75-49dd-9797-b9f5aa41dcc8)** - EsDeeKid<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
