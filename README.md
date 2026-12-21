@@ -19,9 +19,9 @@ A few things I've built:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[Lazy Eye (Jason Bentley Remix)](https://musicbrainz.org/recording/9b9f72b1-288d-4106-bf19-54e1ef5d9d6a)** - Silversun Pickups<br/>
-> ∙ **[Lazy Eye (Jason Bentley Remix)](https://musicbrainz.org/recording/9b9f72b1-288d-4106-bf19-54e1ef5d9d6a)** - Silversun Pickups<br/>
-> ∙ **[So Here We Are](https://music.apple.com/gb/song/1854528976)** - Bloc Party<br/>
+> ∙ **[kisses](https://open.spotify.com/track/7LuPjGUfJqxuW14W4gMrU2)** - Slowdive<br/>
+> ∙ **[Starting Over](https://musicbrainz.org/recording/2bf72659-9c12-49cd-a7f5-8ea27c2dfdb7)** - LSD and the Search for God<br/>
+> ∙ **[I Follow Rivers - The Magician Remix](https://musicbrainz.org/recording/8ec7848b-e266-4abc-99bf-b651206762ad)** - Lykke Li<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
