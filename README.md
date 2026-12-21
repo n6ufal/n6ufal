@@ -19,9 +19,9 @@ A few things I've built:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[Duvet](https://music.apple.com/gb/song/1596227762)** - bôa<br/>
-> ∙ **[Vanished](https://open.spotify.com/track/4AiutRZu2nZnSRatQcczqE)** - Crystal Castles<br/>
-> ∙ **[Myth](https://soundcloud.com/subpop/beach-house-myth-1)** - Beach House<br/>
+> ∙ **[Lazy Eye (Jason Bentley Remix)](https://musicbrainz.org/recording/9b9f72b1-288d-4106-bf19-54e1ef5d9d6a)** - Silversun Pickups<br/>
+> ∙ **[Lazy Eye (Jason Bentley Remix)](https://musicbrainz.org/recording/9b9f72b1-288d-4106-bf19-54e1ef5d9d6a)** - Silversun Pickups<br/>
+> ∙ **[So Here We Are](https://music.apple.com/gb/song/1854528976)** - Bloc Party<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
