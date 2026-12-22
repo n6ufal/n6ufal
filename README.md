@@ -19,9 +19,9 @@ A few things I've built:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[Easter Pink](https://musicbrainz.org/recording/aaf9f56b-9c4d-47c9-8b18-168d49a90b80)** - fakemink<br/>
-> ∙ **[Easter Pink](https://musicbrainz.org/recording/aaf9f56b-9c4d-47c9-8b18-168d49a90b80)** - fakemink<br/>
-> ∙ **[Rottweiler](https://musicbrainz.org/recording/d82c13e7-7d75-49dd-9797-b9f5aa41dcc8)** - EsDeeKid<br/>
+> ∙ **[Pogo (Shinichi Osawa Extended Remix)](https://musicbrainz.org/recording/95d15dc9-9bd8-4273-8140-6cc4f94ba2c7)** - Digitalism<br/>
+> ∙ **[Pogo (Shinichi Osawa Extended Remix)](https://music.youtube.com/watch?v=uPu7j6WFN1U)** - Digitalism<br/>
+> ∙ **[Help I'm Alive](https://musicbrainz.org/recording/03adc808-c5c3-4110-a8d0-341134eeb6f8)** - Metric<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
