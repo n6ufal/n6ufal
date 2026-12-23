@@ -19,9 +19,9 @@ A few things I've built:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[Pogo (Shinichi Osawa Extended Remix)](https://musicbrainz.org/recording/95d15dc9-9bd8-4273-8140-6cc4f94ba2c7)** - Digitalism<br/>
-> ∙ **[Pogo (Shinichi Osawa Extended Remix)](https://music.youtube.com/watch?v=uPu7j6WFN1U)** - Digitalism<br/>
-> ∙ **[Help I'm Alive](https://musicbrainz.org/recording/03adc808-c5c3-4110-a8d0-341134eeb6f8)** - Metric<br/>
+> ∙ **[You Know How We Do It](https://musicbrainz.org/recording/49560035-bb77-4e5a-bbab-535493958a18)** - Ice Cube<br/>
+> ∙ **[You Know How We Do It](https://musicbrainz.org/recording/49560035-bb77-4e5a-bbab-535493958a18)** - Ice Cube<br/>
+> ∙ **[Banquet](https://open.spotify.com/track/3u8VHo1qAzRrrSVHhTfDPa)** - Bloc Party<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
