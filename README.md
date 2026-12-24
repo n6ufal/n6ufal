@@ -19,9 +19,9 @@ A few things I've built:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
+> ∙ **[Star Guitar](https://musicbrainz.org/recording/6e1d3186-c3c9-4477-a34c-920b42ce8641)** - Shinichi Osawa<br/>
+> ∙ **[Lazy Eye - Jason Bentley Remix](https://musicbrainz.org/recording/9b9f72b1-288d-4106-bf19-54e1ef5d9d6a)** - Silversun Pickups<br/>
 > ∙ **[You Know How We Do It](https://musicbrainz.org/recording/49560035-bb77-4e5a-bbab-535493958a18)** - Ice Cube<br/>
-> ∙ **[You Know How We Do It](https://musicbrainz.org/recording/49560035-bb77-4e5a-bbab-535493958a18)** - Ice Cube<br/>
-> ∙ **[Banquet](https://open.spotify.com/track/3u8VHo1qAzRrrSVHhTfDPa)** - Bloc Party<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
