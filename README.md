@@ -19,9 +19,9 @@ A few things I've built:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[Deep Cover](https://musicbrainz.org/recording/e2140e6c-c250-4df8-bd8c-c13a1cd5988e)** - Snoop Dogg<br/>
-> ∙ **U Better Recognize (feat. Dr. Dre)** - Sam Sneed<br/>
-> ∙ **Foe Tha Love of $ (feat. Eazy-E)** - Bone Thugs-n-Harmony<br/>
+> ∙ **[Return of the Tres](https://musicbrainz.org/recording/d0cac67f-a390-456b-a553-4e98e7a69a75)** - Delinquent Habits<br/>
+> ∙ **[Return of the Tres](https://musicbrainz.org/recording/d0cac67f-a390-456b-a553-4e98e7a69a75)** - Delinquent Habits<br/>
+> ∙ **[The Message (feat. Mary J. Blige & Rell)](https://musicbrainz.org/recording/640920a8-1e98-468e-bca8-8052deed1ccb)** - Dr. Dre<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
