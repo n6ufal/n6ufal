@@ -19,9 +19,9 @@ A few things I've built:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[Return of the Tres](https://musicbrainz.org/recording/d0cac67f-a390-456b-a553-4e98e7a69a75)** - Delinquent Habits<br/>
-> ∙ **[Return of the Tres](https://musicbrainz.org/recording/d0cac67f-a390-456b-a553-4e98e7a69a75)** - Delinquent Habits<br/>
-> ∙ **[The Message (feat. Mary J. Blige & Rell)](https://musicbrainz.org/recording/640920a8-1e98-468e-bca8-8052deed1ccb)** - Dr. Dre<br/>
+> ∙ **[The Heinrich Maneuver](https://open.spotify.com/track/4CKuOiUPeGbDsHkT3fmALJ)** - Interpol<br/>
+> ∙ **[Like Eating Glass](https://www.deezer.com/track/3668840862)** - Bloc Party<br/>
+> ∙ **[Entertainment](https://www.youtube.com/watch?v=86_TqlVQscQ)** - Phoenix<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
