@@ -19,9 +19,9 @@ A few things I've built:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[Star Guitar](https://musicbrainz.org/recording/6e1d3186-c3c9-4477-a34c-920b42ce8641)** - Shinichi Osawa<br/>
-> ∙ **[Lazy Eye - Jason Bentley Remix](https://musicbrainz.org/recording/9b9f72b1-288d-4106-bf19-54e1ef5d9d6a)** - Silversun Pickups<br/>
-> ∙ **[You Know How We Do It](https://musicbrainz.org/recording/49560035-bb77-4e5a-bbab-535493958a18)** - Ice Cube<br/>
+> ∙ **[Deep Cover](https://musicbrainz.org/recording/e2140e6c-c250-4df8-bd8c-c13a1cd5988e)** - Snoop Dogg<br/>
+> ∙ **U Better Recognize (feat. Dr. Dre)** - Sam Sneed<br/>
+> ∙ **Foe Tha Love of $ (feat. Eazy-E)** - Bone Thugs-n-Harmony<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
