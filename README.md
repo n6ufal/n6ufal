@@ -20,8 +20,8 @@ A few things I've built:
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
 > ∙ **[Semi-Charmed Life](https://open.spotify.com/track/0YMpvrCmgSNlgrZJNJ6I7J)** - Third Eye Blind<br/>
+> ∙ **[Semi-Charmed Life](https://open.spotify.com/track/0YMpvrCmgSNlgrZJNJ6I7J)** - Third Eye Blind<br/>
 > ∙ **[The Heinrich Maneuver](https://open.spotify.com/track/4CKuOiUPeGbDsHkT3fmALJ)** - Interpol<br/>
-> ∙ **[Like Eating Glass](https://www.deezer.com/track/3668840862)** - Bloc Party<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
