@@ -19,9 +19,9 @@ A few things I've built:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[Crickets Throw Their Voice](https://musicbrainz.org/recording/c3777740-483f-4e55-9562-9a191d55f30a)** - Basement<br/>
-> ∙ **[Crickets Throw Their Voice](https://musicbrainz.org/recording/c3777740-483f-4e55-9562-9a191d55f30a)** - Basement<br/>
-> ∙ **[Everlong](https://music.apple.com/us/song/362133505)** - Foo Fighters<br/>
+> ∙ **[BACKR00MS](https://open.spotify.com/track/2cjhSZd6uZIrp4ddxvvBdn)** - Playboi Carti & Travis Scott<br/>
+> ∙ **[Need Me](https://tidal.com/track/342095705)** - xaviersobased<br/>
+> ∙ **Don't Blink Or Stare** - BloodHound Q50, Bloodhound Lil Jeff & CEO Trayle<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
