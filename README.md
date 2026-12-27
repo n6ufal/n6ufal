@@ -19,9 +19,9 @@ A few things I've built:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
+> ∙ **[Crickets Throw Their Voice](https://musicbrainz.org/recording/c3777740-483f-4e55-9562-9a191d55f30a)** - Basement<br/>
+> ∙ **[Crickets Throw Their Voice](https://musicbrainz.org/recording/c3777740-483f-4e55-9562-9a191d55f30a)** - Basement<br/>
 > ∙ **[Everlong](https://music.apple.com/us/song/362133505)** - Foo Fighters<br/>
-> ∙ **[Lost and Found](https://www.deezer.com/track/3947310261)** - Junior Varsity<br/>
-> ∙ **[Cross The Street](https://music.apple.com/us/song/1815579443)** - Junior Varsity<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
