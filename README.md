@@ -19,9 +19,9 @@ A few things I've built:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
+> ∙ **[pink dreads](https://musicbrainz.org/recording/7f649980-ef5e-4582-b412-2a5b990c1ca0)** - DDG & PlaqueBoyMax<br/>
 > ∙ **[BACKR00MS](https://open.spotify.com/track/2cjhSZd6uZIrp4ddxvvBdn)** - Playboi Carti & Travis Scott<br/>
 > ∙ **[Need Me](https://tidal.com/track/342095705)** - xaviersobased<br/>
-> ∙ **Don't Blink Or Stare** - BloodHound Q50, Bloodhound Lil Jeff & CEO Trayle<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
