@@ -19,9 +19,9 @@ A few things I've built:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[pink dreads](https://musicbrainz.org/recording/7f649980-ef5e-4582-b412-2a5b990c1ca0)** - DDG & PlaqueBoyMax<br/>
-> ∙ **[BACKR00MS](https://open.spotify.com/track/2cjhSZd6uZIrp4ddxvvBdn)** - Playboi Carti & Travis Scott<br/>
-> ∙ **[Need Me](https://tidal.com/track/342095705)** - xaviersobased<br/>
+> ∙ **[U Weren't Here I Really Miss You](https://musicbrainz.org/recording/2ea1f4f5-583a-457a-b74d-12375b3bc87e)** - Cult Member & Mia Martina<br/>
+> ∙ **(free) xaviersobased type beat “i know you”** - bloomcrzy<br/>
+> ∙ **[Reflection](https://musicbrainz.org/recording/1c2bb703-eedd-4cec-95a2-576e02941355)** - Balance And Composure<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
