@@ -19,9 +19,9 @@ A few things I've built:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[U Weren't Here I Really Miss You](https://musicbrainz.org/recording/2ea1f4f5-583a-457a-b74d-12375b3bc87e)** - Cult Member & Mia Martina<br/>
-> ∙ **(free) xaviersobased type beat “i know you”** - bloomcrzy<br/>
-> ∙ **[Reflection](https://musicbrainz.org/recording/1c2bb703-eedd-4cec-95a2-576e02941355)** - Balance And Composure<br/>
+> ∙ **[I Follow Rivers - The Magician Remix](https://open.spotify.com/track/4Jv7lweGIUOFQ7Oq2AtAh9)** - Lykke Li, The Magician<br/>
+> ∙ **[50/50](https://open.spotify.com/track/16QLv8xt9nPNBZCBDm3Gkv)** - SOFY<br/>
+> ∙ **[Deep Diving](https://open.spotify.com/track/4Ji5pXYxvpxIAR87YGGx3Q)** - After<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
