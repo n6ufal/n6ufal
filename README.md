@@ -19,9 +19,9 @@ A few things I've built:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[I Follow Rivers - The Magician Remix](https://open.spotify.com/track/4Jv7lweGIUOFQ7Oq2AtAh9)** - Lykke Li, The Magician<br/>
-> ∙ **[50/50](https://open.spotify.com/track/16QLv8xt9nPNBZCBDm3Gkv)** - SOFY<br/>
-> ∙ **[Deep Diving](https://open.spotify.com/track/4Ji5pXYxvpxIAR87YGGx3Q)** - After<br/>
+> ∙ **[Relaxing with The Rhytm](https://open.spotify.com/track/531CQSWioRFPdHMwgdFM2c)** - BAXLAXBOY<br/>
+> ∙ **[Lepas](https://open.spotify.com/track/51MYrk3cecEmTSb2sZom1P)** - Rub of Rub<br/>
+> ∙ **[Oriental Eksotik](https://open.spotify.com/track/0zoMlNiiZH9fzCPKLHZaQz)** - Rub of Rub<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
