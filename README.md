@@ -19,9 +19,9 @@ A few things I've built:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[Lovers Rock](https://open.spotify.com/track/1H7zdcRD0gLGQY0w5ejGgX)** - TV Girl<br/>
-> ∙ **[Shed](https://titlefightmusic.bandcamp.com/track/shed)** - Title Fight<br/>
-> ∙ **[The Ghost of You](https://musicbrainz.org/recording/80d26588-e7b2-4685-b0d9-0ad635e19bd8)** - My Chemical Romance<br/>
+> ∙ **[Cross The Street](https://open.spotify.com/track/2jsqoaZJqHF1t25vVuONHn)** - Junior Varsity<br/>
+> ∙ **[Like Eating Glass](https://open.spotify.com/track/1SjrfoUnv55TSi3m7EJLli)** - Bloc Party<br/>
+> ∙ **[June](https://open.spotify.com/track/4ztx0lpE5Vx3yg7FereOtS)** - Tigers Jaw<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
