@@ -19,9 +19,9 @@ A few things I've built:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
-> ∙ **[The Sign](https://music.apple.com/gb/song/959563981)** - Ace of Base<br/>
-> ∙ **[Relaxing with The Rhytm](https://open.spotify.com/track/531CQSWioRFPdHMwgdFM2c)** - BAXLAXBOY<br/>
-> ∙ **[Lepas](https://open.spotify.com/track/51MYrk3cecEmTSb2sZom1P)** - Rub of Rub<br/>
+> ∙ **[Lovers Rock](https://open.spotify.com/track/1H7zdcRD0gLGQY0w5ejGgX)** - TV Girl<br/>
+> ∙ **[Shed](https://titlefightmusic.bandcamp.com/track/shed)** - Title Fight<br/>
+> ∙ **[The Ghost of You](https://musicbrainz.org/recording/80d26588-e7b2-4685-b0d9-0ad635e19bd8)** - My Chemical Romance<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
