@@ -19,9 +19,9 @@ A few things I've built:
 
 ## 🎵 Recently played
 <!--START_LISTENBRAINZ_RECENT:{"rows": 3}-->
+> ∙ **[So Here We Are](https://open.spotify.com/track/7Jbf5qUrjaRIQG2GAkabKB)** - Bloc Party<br/>
 > ∙ **[Cross The Street](https://open.spotify.com/track/2jsqoaZJqHF1t25vVuONHn)** - Junior Varsity<br/>
 > ∙ **[Like Eating Glass](https://open.spotify.com/track/1SjrfoUnv55TSi3m7EJLli)** - Bloc Party<br/>
-> ∙ **[June](https://open.spotify.com/track/4ztx0lpE5Vx3yg7FereOtS)** - Tigers Jaw<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ## Around the web
